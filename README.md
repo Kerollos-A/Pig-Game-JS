@@ -1,6 +1,7 @@
 # 🎲 Pig Game – JavaScript Project
 
-A fun two-player dice game built using **HTML**, **CSS**, and **Vanilla JavaScript**.  
+A fun two-player dice game built using **HTML, CSS, and Vanilla JavaScript**.  
+**I specifically implemented the game logic using JavaScript**, including player turns, dice rolls, score calculation, and button interactions.  
 The goal is to be the first player to reach **100 points**. Roll the dice, accumulate points —  
 but beware: if you roll a 1, you lose your current round score!
 
@@ -19,8 +20,8 @@ but beware: if you roll a 1, you lose your current round score!
 - Two-player turn-based gameplay.
 - Dynamic dice roll animations.
 - “Hold” and “New Game” buttons.
+- **Game logic implemented entirely in JavaScript**.
 - DOM manipulation using Vanilla JS.
-- Simple, clean UI with CSS transitions.
 
 ---
 
@@ -33,7 +34,7 @@ but beware: if you roll a 1, you lose your current round score!
 
 ## 📚 About the Project
 This project was created as part of the **“The Complete JavaScript Course”** by **Jonas Schmedtmann**.  
-It demonstrates DOM manipulation, event handling, and basic game logic using Vanilla JavaScript.
+It demonstrates **my JavaScript skills in DOM manipulation, event handling, and game logic implementation**.
 
 ---
 
@@ -45,4 +46,4 @@ It demonstrates DOM manipulation, event handling, and basic game logic using Van
 ---
 
 ## 🚀 Live Demo
-🎮 Try it here → **[Pig Game Live Demo](https://kerollos-a.github.io/Pig-Game-JS/)**  
+🎮 Try it here → **[Pig Game Live Demo](https://kerollos-a.github.io/Pig-Game-JS/)**
